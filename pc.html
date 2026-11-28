@@ -10,7 +10,7 @@
 <meta property="og:url" content="https://azuki-crypto.github.io/shifnoa/pc.html">
 <meta property="og:image" content="https://azuki-crypto.github.io/shifnoa/images/pc/pc-schedule.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ShifNoa(シフノア) Windows版","alternateName":"シフノア","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","description":"看護師長(管理者)向けの勤務表(シフト表)自動作成ソフト ShifNoa(シフノア)のWindows版。夜勤・日勤の割り振り、勤務間隔、希望休、急な欠勤の代わり探しまで対応。職員名や勤務表はパソコンの中だけに保存。3か月無料で、カード登録は不要。","inLanguage":"ja","url":"https://azuki-crypto.github.io/shifnoa/pc.html","downloadUrl":"https://github.com/azuki-crypto/shifnoa/releases/latest","offers":{"@type":"Offer","price":"550","priceCurrency":"JPY","description":"月額(税込)。最初の3か月は無料"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ShifNoa(シフノア) Windows版","alternateName":"シフノア","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","softwareVersion":"1.1.0","description":"看護師長(管理者)向けの勤務表(シフト表)自動作成ソフト ShifNoa(シフノア)のWindows版。夜勤・日勤の割り振り、勤務間隔、希望休、急な欠勤の代わり探しまで対応。職員名や勤務表はパソコンの中だけに保存。3か月無料で、カード登録は不要。","inLanguage":"ja","url":"https://azuki-crypto.github.io/shifnoa/pc.html","downloadUrl":"https://github.com/azuki-crypto/shifnoa/releases/latest","offers":{"@type":"Offer","price":"550","priceCurrency":"JPY","description":"月額(税込)。最初の3か月は無料"}}</script>
 <style>
 :root{--bg:#eaf5fc;--card:#fff;--ink:#0f172a;--sub:#475569;--line:#cbe2f0;--accent:#0284c7;--accent-ink:#fff;--warn-bg:#fffbeb;--warn-ink:#92400e;--warn-line:#d97706}
 @media(prefers-color-scheme:dark){:root{--bg:#0b1620;--card:#12212e;--ink:#e6eef5;--sub:#9fb3c4;--line:#243b4e;--accent:#38a9e0;--accent-ink:#04202f;--warn-bg:#2b2410;--warn-ink:#f5d08a;--warn-line:#a16207}}
@@ -62,6 +62,7 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:24px 16px}
 
 <section class="links">
 <a href="#download"><b>ダウンロード・インストール</b><span>入手の手順と、最初に出る警告について</span></a>
+<a href="#whatsnew"><b>更新情報(1.1.0)</b><span>今回のバージョンで変わったところ</span></a>
 <a href="#license"><b>料金とライセンス</b><span>3か月無料・キーの入力・解約</span></a>
 <a href="#start"><b>はじめかた</b><span>最初の勤務表ができるまで</span></a>
 <a href="#features"><b>Windows版の機能</b><span>時短・パート、代行、研修ほか</span></a>
@@ -72,8 +73,8 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:24px 16px}
 <section id="download">
 <h2>ダウンロード・インストール</h2>
 <div class="card">
-<p><a class="btn" href="https://github.com/azuki-crypto/shifnoa/releases/latest/download/ShifNoa-Setup-1.0.1.exe">最新版をダウンロード(Windows用インストーラー)</a></p>
-<p>ダウンロードした <b>ShifNoa-Setup-○.○.○.exe</b> を、ダブルクリックしてください。質問は出ず、そのままインストールが終わります。</p>
+<p><a class="btn" href="https://github.com/azuki-crypto/shifnoa/releases/latest/download/ShifNoa-Setup-1.1.0.exe">最新版をダウンロード(Windows用インストーラー・v1.1.0)</a></p>
+<p>ダウンロードした <b>ShifNoa-Setup-○.○.○.exe</b> を、ダブルクリックしてください。質問は出ず、そのままインストールが終わります。すでにお使いの方は、アプリを起動したままでも自動で更新されます(手動で入れ直す必要はありません)。</p>
 <ul>
 <li><b>動作環境:</b> Windows 10 / 11(64ビット)</li>
 <li><b>管理者権限は不要です。</b>お使いのユーザーだけにインストールされ、デスクトップとスタートメニューにアイコンができます。</li>
@@ -82,6 +83,24 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:24px 16px}
 </ul>
 <div class="note"><b>初回に「WindowsによってPCが保護されました」と表示されることがあります。</b>これは、アプリに電子署名(有料の証明書)をまだ付けていないためで、ウイルスが見つかったという意味ではありません。「<b>詳細情報</b>」→「<b>実行</b>」を押すと、インストールが進みます。病院のパソコンなど、管理者が実行を制限している場合は、情報システムの担当の方にご相談ください。</div>
 <p>アンインストールは、Windowsの「設定」→「アプリ」から行えます。<b>アンインストールしても、職員・勤務表のデータは消えません</b>(入れ直せばそのまま使えます)。データも完全に消したいときは、アンインストールのあとで、エクスプローラーのアドレス欄に <kbd>%APPDATA%\ShifNoa</kbd> と入力して開き、そのフォルダを削除してください(削除すると元に戻せません。必要なデータは、先にバックアップしてください)。</p>
+</div>
+</section>
+
+<section id="whatsnew">
+<h2>更新情報(バージョン 1.1.0)</h2>
+<div class="card">
+<p>アップデートすると、はじめに「今回の変更点」のお知らせが1回表示されます。おもな変更は次のとおりです。</p>
+<ol style="margin:0;padding-left:1.3em">
+<li><b>勤務希望をまとめて登録:</b> シフト表のスタッフ名をクリックすると、日付を複数選んで一度に希望を登録できます。「平日」「土日祝」「毎週○曜」でまとめて選ぶこともできます。</li>
+<li><b>勤務表の保存/読込:</b> シフト表の「保存/読込」から、途中の勤務表に名前をつけて残し、あとで読み込んで戻せます。</li>
+<li><b>必要人数を曜日別に設定:</b> 日勤・夜勤の必要人数を、月〜土・日祝ごとに決められます。</li>
+<li><b>夜勤専従のスタッフ:</b> スタッフ画面で「夜勤専従」を選ぶと、日勤に入らず夜勤のみで組みます。</li>
+<li><b>急な休みの代わりを探す:</b> 勤務のマスを右クリックして「急な休み・代わりを探す…」を選べます(iPhone / iPad 版でも使えるようになりました)。</li>
+<li><b>分析のグラフ:</b> 病棟の夜勤時間の合計、勤務の内訳・スタッフのレベル構成の円グラフ、日ごとの勤務人数の棒グラフ、何か月かを並べて比べる「期間で比べる」を追加しました。</li>
+<li><b>画面上部のメニュー:</b> メニューを画面の上に横並びにして、勤務表を横に広く表示できるようにしました。</li>
+<li><b>アプリ内の「使い方」:</b> 設定タブの「使い方」から、画面の画像つきの操作説明を見られます。</li>
+<li><b>自動生成の改善:</b> 1日だけの勤務や休みの飛び石、退勤の遅い勤務の翌日に出勤の早い勤務が続く並び、長すぎる連休を、なるべく組まないようにしました。</li>
+</ol>
 </div>
 </section>
 
@@ -110,19 +129,20 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:24px 16px}
 <div class="card"><ol class="steps">
 <li><b>インストール</b>して起動し、ライセンスキー(または施設コード)を登録します。</li>
 <li><b>設定</b>タブで、病棟・チーム、勤務体制(三交代/二交代)、各勤務の必要人数を決めます。</li>
-<li><b>スタッフ</b>タブで、職員の名前・レベル(L1〜L4)・チーム・夜勤上限などを登録します。画面左の「スタッフ一覧」から名前を選ぶと、その人の設定へすぐ移動できます。</li>
-<li>時短・パート、管理者代行、新人とコーチなど、必要な職員は<b>スタッフ</b>タブで設定します。研修や委員会の日程は、<b>設定</b>タブの「予定」に登録します。</li>
-<li><b>シフト表</b>タブで「希望登録」をONにして、休みなどの希望を入れます(マスを右クリックすると、種類を選べます)。</li>
+<li><b>スタッフ</b>タブで、職員の名前・レベル(L1〜L4)・チーム・夜勤上限などを登録します。名前の右のボタンで、管理者・管理者代行・夜勤禁止・夜勤専従などを切り替えます。</li>
+<li>時短・パート、新人とコーチなど、くわしい設定は名前の右の「詳細」から行います。研修や委員会の日程は、<b>設定</b>タブの「予定」に登録します。</li>
+<li><b>シフト表</b>タブで、<b>スタッフ名をクリック</b>して、休みなどの希望をまとめて登録します(日付を複数選べます)。</li>
 <li>「<b>自動生成</b>」を押すと、条件を満たす勤務表が作られます。</li>
 <li>赤枠や警告を見ながら、マスを<b>クリック</b>または<b>右クリック</b>して微調整し、設定画面から <b>Excel / PDF</b> に出力します。データは<b>バックアップ</b>も取っておくと安心です。</li>
 </ol></div>
-<figure><img src="images/pc/pc-schedule.jpg" alt="シフト表画面" loading="lazy"><figcaption>シフト表。1か月分と集計が、横にスクロールしなくても1画面に収まります。</figcaption></figure>
+<figure><img src="images/pc/pc-schedule.jpg" alt="シフト表画面" loading="lazy"><figcaption>シフト表。メニューは画面の上にあり、1か月分と集計が、横にスクロールしなくても1画面に収まります。</figcaption></figure>
 
 <h3>マスの操作</h3>
 <div class="card">
 <ul style="margin:0;padding-left:1.3em">
-<li><b>クリック:</b> 「日勤→休み→有休→半休」と切り替わります(希望登録中は、希望が切り替わります)。</li>
-<li><b>右クリック:</b> メニューが開き、早出・遅出・準夜・深夜・半日勤務・研修・特別休暇・リリーフなど、すべての勤務から選べます。メニューは <kbd>Esc</kbd> キーか、外側のクリックで閉じます。</li>
+<li><b>クリック:</b> 「日勤→休み→有休→半休」と切り替わります。</li>
+<li><b>右クリック:</b> メニューが開き、早出・遅出・準夜・深夜・半日勤務・研修・特別休暇・リリーフなど、すべての勤務から選べます。「急な休み・代わりを探す」もここから使えます。メニューは <kbd>Esc</kbd> キーか、外側のクリックで閉じます。</li>
+<li><b>スタッフ名をクリック:</b> その人の勤務希望を、日付をまとめて選んで登録できます。</li>
 <li><b>日付の見出しを右クリック:</b> その日の警告(人数不足など)の理由が表示されます。</li>
 </ul>
 </div>
@@ -132,6 +152,11 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:24px 16px}
 <section id="features">
 <h2>Windows版の機能</h2>
 <div class="feat">
+<div class="card"><h3>勤務希望の一括登録</h3><p>スタッフ名をクリックして、日付を複数選び、休み・有給・日勤・夜勤などの希望をまとめて登録。「平日」「土日祝」「毎週○曜」でまとめて選ぶこともできます。</p></div>
+<div class="card"><h3>勤務表の保存/読込</h3><p>途中の勤務表に名前をつけて残し、あとで読み込んで戻せます。自動生成をやり直す前や、希望の入力途中の保存に便利です。保存データはバックアップにも含まれます。</p></div>
+<div class="card"><h3>必要人数を曜日別に設定</h3><p>日勤・夜勤の必要人数を、「平日 / 土日祝」の2区分か、月〜土・日祝ごとの曜日別で指定できます。祝日は曜日にかかわらず「日・祝」の人数で組みます。</p></div>
+<div class="card"><h3>夜勤専従</h3><p>職員ごとに「夜勤専従」を設定すると、日勤には入れず、夜勤上限の範囲でできるだけ夜勤に入れます(所定時間は目標にしません)。</p></div>
+<div class="card"><h3>分析のグラフ</h3><p>病棟の夜勤時間の合計、勤務の内訳とスタッフのレベル構成の円グラフ、日ごとの勤務人数の棒グラフを表示。「期間で比べる」で、何か月かの連休・夜勤回数・夜勤時間の偏りも見られます。</p></div>
 <div class="card"><h3>時短・パート</h3><p>職員ごとに、勤務形態(常勤/時短/パート)と1日の勤務時間を設定。パートは「週の日数」「曜日固定」「月の時間」から選べます。日勤の必要人数に数えるかも選べます。</p></div>
 <div class="card"><h3>研修・委員会</h3><p>日付を指定するほか、「毎月第3木曜日」「毎週」のような繰り返しも登録できます。研修は終日・午前・午後に対応(半日は残りを病棟で勤務)。本人の希望と重なった日は希望を優先して知らせます。</p></div>
 <div class="card"><h3>夏季休暇・特別休暇</h3><p>勤務時間に数える休暇です(有休と同じ扱い)。慶弔などにお使いください。</p></div>
@@ -143,9 +168,10 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:24px 16px}
 <div class="card"><h3>Excel・PDFの出力</h3><p>色・罫線つきの Excel(.xlsx)と PDF に、A4横1枚で出力できます。チームごとの並び、個人ごとの集計、日ごとの人数、凡例が入ります。</p></div>
 <div class="card"><h3>バックアップ</h3><p>全病棟のデータをファイルに書き出し・読み込みできます。パスワードでの暗号化は任意です。別のパソコンへのお引っ越しにも使えます。</p></div>
 </div>
-<figure><img src="images/pc/pc-staff.jpg" alt="スタッフ画面" loading="lazy"><figcaption>スタッフ画面。左のチーム別の一覧から名前を選ぶと、その人の設定へ移動します(図は「時短」を設定した例)。</figcaption></figure>
+<figure><img src="images/pc/pc-staff.jpg" alt="スタッフ画面" loading="lazy"><figcaption>スタッフ画面。名前の右のボタンで、管理者・夜勤禁止・夜勤専従などを切り替えます。</figcaption></figure>
+<figure><img src="images/pc/pc-analysis.jpg" alt="分析画面" loading="lazy"><figcaption>分析画面。病棟の夜勤時間の合計と、勤務の内訳・レベル構成・日ごとの人数などをグラフで表示します。</figcaption></figure>
 <figure><img src="images/pc/pc-substitute.jpg" alt="代わりの候補" loading="lazy"><figcaption>急な休みの代わりの候補。良い順に並び、押すとそのまま反映されます(元に戻すこともできます)。</figcaption></figure>
-<figure><img src="images/pc/pc-settings.jpg" alt="設定画面" loading="lazy"><figcaption>設定画面。管理者代行が必要な日、チームリーダー、研修・委員会の予定などを設定します。</figcaption></figure>
+<figure><img src="images/pc/pc-settings.jpg" alt="設定画面" loading="lazy"><figcaption>設定画面。「その他の条件」の下に、管理者代行が必要な日、チームリーダー、研修・委員会の予定などを設定します。</figcaption></figure>
 </section>
 
 <section id="faq">
